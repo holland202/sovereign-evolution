@@ -23,3 +23,7 @@ jobs:
 
       - name: evidence engine (adversarial suite)
         run: python3 tests/test_evidence_engine.py
+      - name: Research-skill copies match their pinned source (and the check can fail)
+        run: |
+          python3 tools/skills/check_copy.py
+          python3 tools/skills/check_copy.py --selftest
