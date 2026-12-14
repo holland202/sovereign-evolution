@@ -1,6 +1,6 @@
 {"version":3,"term":{"cols":56,"rows":29,"type":"xterm-256color"},"timestamp":1782680901,"env":{"SHELL":"/data/data/com.termux/files/usr/bin/bash"}}
 [0.035, "o", "\u001b[H\u001b[2J\u001b[3J"]
-[0.001, "o", "\u001b[1;35mSOVEREIGN CORTEX | 8-ELITE | 31°C_STAB\u001b[0m\r\n\u001b[1;34mANCHOR: Michelle / JAK2 V617F+ / 11.0%\u001b[0m\r\n\u001b[1;33mGEOSYNC: Davenport, OK / 74026\u001b[0m\r\n\u001b[1;32mVAULT: 6.7G Residency Detected\u001b[0m\r\n\r\n"]
+[0.001, "o", "\u001b[1;35mSOVEREIGN CORTEX | 8-ELITE | 31°C_STAB\u001b[0m\r\n\u001b[1;34mANCHOR: [redacted]\u001b[0m\r\n\u001b[1;33mGEOSYNC: [redacted]\u001b[0m\r\n\u001b[1;32mVAULT: 6.7G Residency Detected\u001b[0m\r\n\r\n"]
 [0.001, "o", "bash: cd: /data/data/com.termux/files/home/sovereign/evolution: No such file or directory\r\n"]
 [0.049, "o", "python3: can't open file '/data/data/com.termux/files/home/health_monitor.py': [Errno 2] No such file or directory\r\n"]
 [0.004, "o", "\u001b[0;36m--- RECENT EVOLUTION ---\u001b[0m\r\n"]
